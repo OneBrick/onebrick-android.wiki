@@ -1,2 +1,1 @@
-
-* Useful git commands
+* Useful git commands -> https://github.com/OneBrick/onebrick-android/wiki/Useful-git-commands
