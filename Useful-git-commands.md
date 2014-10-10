@@ -6,6 +6,6 @@
 
 ### Merge your branch to master and push
 `git checkout master`
-`git pull`
-`git merge ashwin-dev`
+`git pull `
+`git merge ashwin-dev `
 `git push origin master`
