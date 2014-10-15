@@ -1,4 +1,29 @@
 * http://dev-v3.gotpantheon.com/noauth/chapters.json
+```
+{
+101: {
+nid: "101",
+title: "San Francisco",
+field_chapter_events_email_value: "sf-events",
+field_chapter_recruiting_email_value: "sf-newmgr",
+field_chapter_staff_value: "sf-staff"
+},
+102: {
+nid: "102",
+title: "New York",
+field_chapter_events_email_value: "ny-events",
+field_chapter_recruiting_email_value: "nyc",
+field_chapter_staff_value: "ny-staff"
+},
+103: {
+nid: "103",
+title: "Chicago",
+field_chapter_events_email_value: "chicago-events",
+field_chapter_recruiting_email_value: "chicago-exec",
+field_chapter_staff_value: "chicago-staff"
+}
+}
+```
 * http://dev-v3.gotpantheon.com/noauth/event.json?nitems=100&chapter=101&uid=1
 ```
 [
